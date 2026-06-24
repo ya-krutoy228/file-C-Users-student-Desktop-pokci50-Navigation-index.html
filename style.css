@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(162, 0, 255);
+    background-image: url(./images/16264680_v933-audi-39.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+    color: blueviolet;
+    text-shadow: 0px 0px 25px rgb(255, 255, 255);
+    font-size: 50px;
+}
+
+p{
+    font-size: 28px;
+}
+
+button{
+    font-size: 20px;
+    padding: 10px 20px ;
+    border: none;
+    background-color: rgb(109, 52, 202);
+    color: white;
+    border-radius: 30pc;
+    box-shadow: 0px 0px 50px rgb(255, 227, 105);
+}
+
+button:hover{
+    background-color: rgb(255, 227, 105);
+}
